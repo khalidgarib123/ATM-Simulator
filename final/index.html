@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ElectroShop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>ElectroShop</h1>
+    <div id="cart-count">Cart: 0</div>
+    <header>
+  <h1>ElectroShop</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="cart.html">Cart</a>
+  </nav>
+</header>
+
+  </header>
+
+  <main>
+    <div class="product" data-name="Smartphone" data-price="299">
+      <img src="images/smartphone.jpg" alt="Smartphone" />
+      <h2>Smartphone</h2>
+      <p>$299</p>
+      <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <div class="product" data-name="Laptop" data-price="799">
+      <img src="images/laptop.jpg" alt="Laptop" />
+      <h2>Laptop</h2>
+      <p>$799</p>
+      <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <div class="product" data-name="Headphones" data-price="99">
+      <img src="images/headphones.jpg" alt="Headphones" />
+      <h2>Headphones</h2>
+      <p>$99</p>
+      <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
